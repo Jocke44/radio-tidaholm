@@ -7,7 +7,7 @@ export default function Home() {
   return (
    
       <main className="min-h-screen bg-stone-100">
-        <Navbar />
+       
         <Hero />
         <Shows />
       </main>
